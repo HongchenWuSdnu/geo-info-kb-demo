@@ -1,0 +1,10 @@
+[
+  {"data_product": "测绘数据", "field": "地理坐标", "sensitivity": "高", "tag": "空间敏感"},
+  {"data_product": "测绘数据", "field": "宗地编号", "sensitivity": "中", "tag": "唯一标识"},
+  {"data_product": "遥感影像", "field": "图斑编号", "sensitivity": "中", "tag": "属性敏感"},
+  {"data_product": "遥感影像", "field": "影像分辨率", "sensitivity": "低", "tag": "一般属性"},
+  {"data_product": "不动产登记", "field": "业主姓名", "sensitivity": "高", "tag": "个人敏感"},
+  {"data_product": "不动产登记", "field": "权属单位", "sensitivity": "高", "tag": "主体敏感"},
+  {"data_product": "生态红线", "field": "区划代码", "sensitivity": "中", "tag": "行政敏感"},
+  {"data_product": "生态红线", "field": "保护目标", "sensitivity": "低", "tag": "生态属性"}
+]

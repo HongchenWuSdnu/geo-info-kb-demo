@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/geo-info-kb-demo/static/css/main.6a3127db.css",
+    "main.js": "/geo-info-kb-demo/static/js/main.a59322da.js",
+    "index.html": "/geo-info-kb-demo/index.html",
+    "main.6a3127db.css.map": "/geo-info-kb-demo/static/css/main.6a3127db.css.map",
+    "main.a59322da.js.map": "/geo-info-kb-demo/static/js/main.a59322da.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6a3127db.css",
+    "static/js/main.a59322da.js"
+  ]
+}

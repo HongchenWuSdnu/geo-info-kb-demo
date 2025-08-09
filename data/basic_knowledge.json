@@ -1,0 +1,12 @@
+[
+  {"subject": "《网络安全法》", "predicate": "规定", "object": "数据分类分级"},
+  {"subject": "《数据安全法》", "predicate": "明确", "object": "数据处理责任"},
+  {"subject": "《测绘法》", "predicate": "规范", "object": "测绘数据管理"},
+  {"subject": "GB/T 22240-2020", "predicate": "规范", "object": "数据安全等级保护"},
+  {"subject": "OGC规范", "predicate": "定义", "object": "空间数据交换标准"},
+  {"subject": "术语本体", "predicate": "包含", "object": "技术措施"},
+  {"subject": "管理规范", "predicate": "涉及", "object": "数据管理"},
+  {"subject": "数据分类分级", "predicate": "涉及", "object": "地理坐标"},
+  {"subject": "典型案例", "predicate": "案例", "object": "权属数据泄露事件"},
+  {"subject": "数据处理责任", "predicate": "要求", "object": "风险评估"}
+]

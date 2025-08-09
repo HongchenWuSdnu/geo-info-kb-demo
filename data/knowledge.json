@@ -1,0 +1,7 @@
+[
+  {"subject": "《网络安全法》", "predicate": "规定", "object": "数据分类分级"},
+  {"subject": "数据分类分级", "predicate": "涉及", "object": "地理坐标"},
+  {"subject": "地理坐标", "predicate": "风险等级", "object": "高"},
+  {"subject": "权属单位", "predicate": "风险等级", "object": "高"},
+  {"subject": "地类", "predicate": "风险等级", "object": "中"}
+]
